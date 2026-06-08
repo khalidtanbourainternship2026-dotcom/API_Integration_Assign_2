@@ -2,7 +2,7 @@ import 'dart:convert' as convert;
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
-import 'package:khalid_api/api_model.dart';
+import 'package:joke/api_model.dart';
 
 class JokeApiService {
   Future<Joke?> getJoke() async {
